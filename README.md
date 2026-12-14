@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Sohail Akram 👋
 
-<!--
-**Sohail-90/Sohail-90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year B.Tech Computer Science Engineering student at TITE.
 
-Here are some ideas to get you started:
+💻 Currently learning programming and web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- 🌱 Learning JavaScript, React and C++.
+- 💡 Interested in Artificial Intelligence and Software Engineering.
+- 🎯 Working towards becoming an AI Engineer and Full-Stack Developer.
+- 🔍 I enjoy solving problems and learning new technologies.
+
+### Technical Skills
+- Languages: C++, JavaScript
+- Frontend: HTML, CSS, React, Bootstrap
+- Tools: Git, GitHub
+
+### Current Goals
+- Strengthen programming fundamentals.
+- Build practical web development projects.
+- Learn backend development.
+- Explore Artificial Intelligence and Machine Learning.
+
+### Connect With Me
+- LinkedIn: [https://www.linkedin.com/in/sohail-akram-433766249/]
+- GitHub: [Add your GitHub profile URL]
+
+---
+*Always learning. Always building. Always improving.*
