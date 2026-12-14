@@ -23,7 +23,7 @@
 
 ### Connect With Me
 - LinkedIn: [https://www.linkedin.com/in/sohail-akram-433766249/]
-- GitHub: [Add your GitHub profile URL]
+- GitHub: [https://github.com/Sohail-90]
 
 ---
 *Always learning. Always building. Always improving.*
