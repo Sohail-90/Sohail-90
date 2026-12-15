@@ -67,7 +67,7 @@ Hi! I'm **Sohail Akram**, a first-year B.Tech Computer Science and Engineering s
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=Sohail-90&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -77,7 +77,7 @@ Hi! I'm **Sohail Akram**, a first-year B.Tech Computer Science and Engineering s
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sohial-90&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
