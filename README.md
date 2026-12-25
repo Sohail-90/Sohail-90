@@ -61,9 +61,9 @@ Hi! I'm **Sohail Akram**, a first-year B.Tech Computer Science and Engineering s
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sohail-90&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sohail-90&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/>
 
@@ -77,7 +77,7 @@ Hi! I'm **Sohail Akram**, a first-year B.Tech Computer Science and Engineering s
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sohial-90&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sohail-90&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 
 </div>
 
